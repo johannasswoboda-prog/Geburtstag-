@@ -1,0 +1,1 @@
+Statische Dateien kommen hier rein.
